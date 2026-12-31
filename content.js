@@ -1,0 +1,163 @@
+// MODIFIEZ VOS INFORMATIONS ICI. Une valeur vide "" affiche "à venir".
+const CONTACT = {
+  email: "carlainekourembahe@gmail.com",
+  whatsapp: "242068971449",
+  linkedin: "https://www.linkedin.com/in/carlain-ekouerembahe-431956406/",
+  github: "https://github.com/loryse906",
+  formEndpoint: "",
+}; // whatsapp: 242XXXXXXXXX
+const ROLES = [
+  "Développeur d’applications SaaS",
+  "Développeur web",
+  "Passionné des technologies numériques",
+  "Technicien en réseaux et télécommunications",
+];
+const EXPERIENCES = [
+  {
+    org: "Parc Culturel Alima, Oyo",
+    logo: "alima",
+    date: "27 juin – 27 septembre 2026",
+    title: "Service commercial",
+    img: "espaces",
+    sum: "Accueil, vente et suivi des recettes.",
+    tasks: [
+      "Accueil, orientation et communication avec la clientèle",
+      "Vente des tickets et boissons, enregistrement des ventes",
+      "Suivi des ventes et des montants encaissés",
+    ],
+    skills: "Relation client, rigueur, traçabilité des opérations",
+    tools: "Machine d’enregistrement des ventes, outils informatiques",
+  },
+  {
+    org: "Parc Culturel Alima, Oyo",
+    logo: "alima",
+    date: "27 juin – 27 septembre 2026",
+    title: "Espace de jeux pour enfants",
+    img: "jeux",
+    sum: "Sécurité des enfants et contrôle des équipements.",
+    tasks: [
+      "Supervision des enfants et gestion du temps de jeu",
+      "Vérification de l’état des structures et du trampoline",
+      "Mise en route et contrôle des souffleurs",
+    ],
+    skills: "Vigilance, organisation, patience",
+    tools: "Structures gonflables, souffleurs, trampoline",
+  },
+  {
+    org: "Parc Culturel Alima, Oyo",
+    logo: "alima",
+    date: "27 juin – 27 septembre 2026",
+    title: "Cinéma, projection et événements",
+    img: "cinema",
+    extra: "concert",
+    sum: "Films, matchs en plein air et concerts.",
+    tasks: [
+      "Préparation de la salle : éclairage, climatisation, matériel",
+      "Téléchargement des films, chargement des clés KDM et projection",
+      "Utilisation du système Globecast",
+      "Retransmission des matchs de la Coupe du monde jusqu’à la finale",
+      "Appui aux concerts, montage audiovisuel et configuration de routeurs",
+    ],
+    skills: "Projection numérique, diagnostic, sang-froid en public",
+    tools: "Vidéoprojecteurs, ordinateur, routeurs, sonorisation, Globecast",
+  },
+  {
+    org: "Congo Télécom",
+    logo: "congo",
+    date: "Durée : 1 mois",
+    title: "Stage : services Access et Énergie",
+    img: "materiel",
+    extra: "cable",
+    sum: "Réseau d’accès, connexions Wi-Fi et alimentation des équipements.",
+    tasks: [
+      "Access : participation à l’extension et au déploiement des câbles",
+      "Access : participation à l’installation du Wi-Fi chez les utilisateurs",
+      "Access : configuration des modems et des mots de passe Wi-Fi",
+      "Access : découverte des interventions de raccordement des abonnés",
+      "Énergie : découverte de l’alimentation des équipements télécoms",
+      "Énergie : rôle des transformateurs et des batteries dans la continuité de service",
+    ],
+    skills: "Réseaux d’accès, paramétrage, travail de terrain",
+    tools: "Modems, câbles, outillage d’intervention",
+  },
+];
+const PROJECTS = [
+  {
+    cat: "Logiciels scolaires",
+    title: "Application de gestion scolaire",
+    desc: "Déployée dans plus de cinq établissements.",
+    goal: "Centraliser et automatiser l’administration scolaire.",
+    feat: [
+      "Inscriptions et dossiers des élèves",
+      "Gestion des notes",
+      "Suivi des informations scolaires",
+    ],
+    mock: 1,
+  },
+  {
+    cat: "Applications SaaS",
+    title: "Applications de gestion",
+    desc: "Solutions SaaS et de gestion pour les entreprises.",
+    goal: "Digitaliser les processus quotidiens.",
+    feat: ["Données centralisées", "Tableaux de suivi", "Automatisation de tâches"],
+  },
+  {
+    cat: "Coiffure",
+    title: "Mokoutou Patricia Coiffure",
+    desc: "Site de haute coiffure à Brazzaville.",
+    goal: "Présenter le savoir-faire et faciliter la prise de rendez-vous.",
+    feat: ["Galerie de coiffures", "Page de rendez-vous", "Contact"],
+    url: "https://loryse906.github.io/mokoutou-patricia/",
+  },
+  {
+    cat: "Restaurants",
+    title: "Sites pour restaurants",
+    desc: "Maquette illustrative.",
+    goal: "Donner envie et informer les clients.",
+    feat: ["Carte des plats", "Horaires et accès", "Réservation"],
+    url: "",
+  },
+  {
+    cat: "Hôtels",
+    title: "Sites pour hôtels",
+    desc: "Maquette illustrative.",
+    goal: "Présenter l’établissement et recevoir des demandes.",
+    feat: ["Galerie des chambres", "Services", "Demande de réservation"],
+    url: "",
+  },
+];
+const SKILLS = {
+  Développement: [
+    "Applications web",
+    "Applications SaaS",
+    "Logiciels de gestion",
+    "Solutions pour entreprises",
+    "Sites web",
+  ],
+  "Réseaux et télécoms": [
+    "Configuration de modems et routeurs",
+    "Connexions Wi-Fi",
+    "Infrastructures télécoms (notions)",
+    "Réseaux d’accès (découverte)",
+    "Énergie télécom (notions)",
+  ],
+  "Gestion numérique": [
+    "Administration informatisée",
+    "Outils de gestion",
+    "Inscriptions scolaires",
+    "Gestion des notes",
+    "Digitalisation des processus",
+  ],
+  Outils: [
+    "Microsoft Word",
+    "Microsoft Excel",
+    "Cisco Packet Tracer",
+    "Outils de développement web",
+    "Outils de conception graphique",
+  ],
+};
+const CERTS = [
+  ["2022", "Certificat en marketing digital", ""],
+  ["2024", "Formation en arithmétique commerciale", ""],
+  ["2025", "Initiation au développement web et aux réseaux, ISPSLO", ""],
+]; // 3e valeur : chemin du justificatif
